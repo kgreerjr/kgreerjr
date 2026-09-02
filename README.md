@@ -1,37 +1,43 @@
 # Hey, I'm Kenny 👋
 
-Computer Science student at SNHU (Project Management Concentration | Applied Mathematics Minor), graduating December 2026. I recently completed a 9-week IT internship at PatientPoint in Cincinnati, where I handled 110 support tickets and delivered 8 sprint stories across endpoint management, identity, and security tooling.
+I'm a Computer Science student at SNHU with a Project Management concentration and an Applied Mathematics minor, graduating in December 2026. I just wrapped up an IT internship at PatientPoint in Cincinnati.
 
-I build with Python, Java, and C++ — interested in IT operations, systems administration, and automation.
+Most of what I build is automation. I would rather spend an afternoon building something once than do the same task by hand fifty times, so things like my calendars, my coursework files, and my job search all run themselves now. I build with Claude, and I am interested in internal tooling, IT operations, and systems administration.
 
 ---
 
 ## 🛠️ Tech Stack
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=flat&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat&logo=powershell&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![Intune](https://img.shields.io/badge/Microsoft%20Intune-0078D4?style=flat&logo=microsoft&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat&logo=jira&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Microsoft Intune](https://img.shields.io/badge/Microsoft_Intune-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
 ---
 
-## 📌 Featured Projects
+## 📌 What I've Built
 
-| Project | Language | Description |
+| Project | Built with | What it does |
 |---|---|---|
-| [gcal-icloud-sync](https://github.com/kgreerjr/gcal-icloud-sync) | Python | Serverless Google Calendar to iCloud sync running on GitHub Actions |
-| [OpenGL-3D-Scene](https://github.com/kgreerjr/OpenGL-3D-Scene) | C++ | 3D desk environment built in OpenGL with custom GLSL shaders |
-| [Software-Testing](https://github.com/kgreerjr/Software-Testing) | Java | TDD service classes with full JUnit test suites |
-| [NBA-Statistical-Analysis](https://github.com/kgreerjr/NBA-Statistical-Analysis) | Python | Statistical analysis and hypothesis testing on NBA game data |
-| [ABCU-Advising-System](https://github.com/kgreerjr/ABCU-Advising-System) | C++ | Binary Search Tree for course lookup and prerequisite tracking |
+| [gcal-icloud-sync](https://github.com/kgreerjr/gcal-icloud-sync) | Python, CalDAV | Syncs my Google calendars into a shared iCloud calendar. Went through three versions and now runs every 15 minutes on an old MacBook I set up as a server |
+| [d2-build-tracker](https://github.com/kgreerjr/d2-build-tracker) | HTML, CSS, JS | Single-page Destiny 2 build reference I built because I could not keep the systems straight. One file, no dependencies |
+| [portfolio](https://github.com/kgreerjr/portfolio) | HTML, CSS, JS | My portfolio site, built as a single file with hash routing and no build step |
+| [OpenGL-3D-Scene](https://github.com/kgreerjr/OpenGL-3D-Scene) | C++ | A real desk recreated in 3D with custom GLSL shaders, texture mapping, and camera navigation |
+| [NBA-Statistical-Analysis](https://github.com/kgreerjr/NBA-Statistical-Analysis) | Python | Hypothesis testing and confidence intervals on NBA game data using pandas and scipy |
+| [Software-Testing](https://github.com/kgreerjr/Software-Testing) | Java | Service classes written test-first, each with a full JUnit suite |
 
 ---
 
 ## 📫 Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kenneth-greer-jr/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/kgreerjr)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kenneth-greer-jr/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kenny.greer04@gmail.com)

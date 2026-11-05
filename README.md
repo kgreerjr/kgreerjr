@@ -29,6 +29,7 @@ Most of what I build is automation. I would rather spend an afternoon building s
 | Project | Built with | What it does |
 |---|---|---|
 | [gcal-icloud-sync](https://github.com/kgreerjr/gcal-icloud-sync) | Python, CalDAV | Syncs my Google calendars into a shared iCloud calendar. Went through three versions and now runs every 15 minutes on an old MacBook I set up as a server |
+| [Kitchen-Rush](https://github.com/kgreerjr/Kitchen-Rush) | JavaScript, TypeScript, Netlify | Real-time co-op party game where 2 to 6 players join from their phones and each phone holds one piece of the kitchen. Serverless rooms with conflict-safe writes, entered in Handshake's AI Skills Studio challenge with OpenAI. [Play it](https://kitchen-rush.netlify.app) |
 | [d2-build-tracker](https://github.com/kgreerjr/d2-build-tracker) | HTML, CSS, JS | Single-page Destiny 2 build reference I built because I could not keep the systems straight. One file, no dependencies |
 | [portfolio](https://github.com/kgreerjr/portfolio) | HTML, CSS, JS | My portfolio site, built as a single file with hash routing and no build step |
 | [OpenGL-3D-Scene](https://github.com/kgreerjr/OpenGL-3D-Scene) | C++ | A real desk recreated in 3D with custom GLSL shaders, texture mapping, and camera navigation |

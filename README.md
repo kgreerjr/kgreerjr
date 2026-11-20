@@ -30,7 +30,7 @@ Most of what I build is automation. I would rather spend an afternoon building s
 |---|---|---|
 | [gcal-icloud-sync](https://github.com/kgreerjr/gcal-icloud-sync) | Python, CalDAV | Syncs my Google calendars into a shared iCloud calendar. Went through three versions and now runs every 15 minutes on an old MacBook I set up as a server |
 | [Kitchen-Rush](https://github.com/kgreerjr/Kitchen-Rush) | JavaScript, TypeScript, Netlify | Real-time co-op party game where 2 to 6 players join from their phones and each phone holds one piece of the kitchen. Serverless rooms with conflict-safe writes, entered in Handshake's AI Skills Studio challenge with OpenAI. [Play it](https://kitchen-rush.netlify.app) |
-| [d2-build-tracker](https://github.com/kgreerjr/d2-build-tracker) | HTML, CSS, JS | Single-page Destiny 2 build reference I built because I could not keep the systems straight. One file, no dependencies |
+| [ECU-Jordan-Redesign](https://github.com/kgreerjr/ECU-Jordan-Redesign) | Frosty Editor, Python | College Football 27 mod that switches East Carolina from Adidas to Jordan Brand and adds custom uniforms, released to the College Football Modding Community. Built with Claude writing the Python tooling while I designed the mod and did all the editing and testing |
 | [OpenGL-3D-Scene](https://github.com/kgreerjr/OpenGL-3D-Scene) | C++ | A real desk recreated in 3D with custom GLSL shaders, texture mapping, and camera navigation |
 | [NBA-Statistical-Analysis](https://github.com/kgreerjr/NBA-Statistical-Analysis) | Python | Hypothesis testing and confidence intervals on NBA game data using pandas and scipy |
 | [Software-Testing](https://github.com/kgreerjr/Software-Testing) | Java | Service classes written test-first, each with a full JUnit suite |
